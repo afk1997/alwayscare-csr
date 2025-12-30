@@ -1,5 +1,6 @@
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
+import { SevaInAction } from './components/sections/SevaInAction';
 import { WhyUs } from './components/sections/WhyUs';
 import { ImpactStats } from './components/sections/ImpactStats';
 import { Partnerships } from './components/sections/Partnerships';
@@ -15,6 +16,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <SevaInAction />
         <WhyUs />
         <ImpactStats />
         <Partnerships />
